@@ -1,0 +1,18 @@
+[gd_scene load_steps=2 format=3 uid="uid://bbs2ixirsqvae"]
+
+[ext_resource type="PackedScene" uid="uid://b5iw38yia2f4b" path="res://UI/Scenes/crosshair_draw.tscn" id="1_qei3s"]
+
+[node name="UserInterface" type="CanvasLayer"]
+
+[node name="Crosshair" type="CenterContainer" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CrosshairDraw" parent="Crosshair" instance=ExtResource("1_qei3s")]
+layout_mode = 2
+thickness = 2.0
+gap_angle = 35.0
+segments = 2

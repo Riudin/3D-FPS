@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://b5iw38yia2f4b"]
+
+[ext_resource type="Script" uid="uid://dccukx834nw7a" path="res://UI/Scripts/crosshair_draw.gd" id="1_nfunk"]
+
+[node name="CrosshairDraw" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_nfunk")

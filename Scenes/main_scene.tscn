@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://bqbr1jfqmlrjl"]
+
+[ext_resource type="PackedScene" uid="uid://cy2qjm53n2b5" path="res://Scenes/prototype_level.tscn" id="1_6l7je"]
+[ext_resource type="Script" uid="uid://dvfqhfh8hu0c5" path="res://Util/Managers/game_manager.gd" id="1_jv6wh"]
+[ext_resource type="PackedScene" uid="uid://bbs2ixirsqvae" path="res://UI/Scenes/user_interface.tscn" id="2_jv6wh"]
+
+[node name="MainScene" type="Node"]
+
+[node name="Managers" type="Node" parent="."]
+
+[node name="GameManager" type="Node" parent="Managers"]
+script = ExtResource("1_jv6wh")
+
+[node name="CurrentLevel" type="Node3D" parent="."]
+
+[node name="PrototypeLevel" parent="CurrentLevel" instance=ExtResource("1_6l7je")]
+
+[node name="UserInterface" parent="." instance=ExtResource("2_jv6wh")]
